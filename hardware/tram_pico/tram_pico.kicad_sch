@@ -11479,7 +11479,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Module:RaspberryPi_Pico_SMD"
+		(property "Footprint" "Module:RaspberryPi_Pico_Common_THT"
 			(at 154.94 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -12894,7 +12894,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "be7a8508-bb3d-45cd-9e92-248b11ea5e78")
-		(property "Reference" "T1"
+		(property "Reference" "U20"
 			(at 17.78 105.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12916,7 +12916,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Transputer:TRAM"
+		(property "Footprint" "Transputer:TRAM-1-MB_Socket_With_Describtion"
 			(at 17.018 130.048 90)
 			(hide yes)
 			(show_name no)
@@ -13021,7 +13021,7 @@
 		(instances
 			(project "tram_pico"
 				(path "/37851e2b-0c2b-4069-a69e-94e84a798120"
-					(reference "T1")
+					(reference "U20")
 					(unit 1)
 				)
 			)
